@@ -18,6 +18,6 @@ Here are some ideas to get you started:
 Go <- Rust
 
 #### Works
-[ForifyIntel](https://fortifyintel.com)
+[Ousia](https://crates.io/crates/ousia)
 
 [Valync](https://npmjs.org/package/valync)
